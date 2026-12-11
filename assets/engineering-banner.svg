@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Aditya Mondal — Software and Systems</title><desc id="desc">Engineering notebook with database tree, mesh topology and signal illustrations.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#aec5b3" stroke-opacity=".12"/></pattern></defs>
+<rect width="1000" height="300" rx="16" fill="#203d34"/><rect x="16" y="16" width="968" height="268" rx="7" fill="none" stroke="#6a8c7b" stroke-opacity=".65"/>
+<path d="M650 17H983V283H650Z" fill="url(#grid)"/><path d="M650 17V283" stroke="#789586" stroke-opacity=".65"/>
+<g font-family="monospace" font-size="13" letter-spacing="2" fill="#b9d0bb"><text x="43" y="53">STEADIPEX / ENGINEERING NOTEBOOK</text><text x="43" y="252">SYSTEMS  /  APPLIED AI  /  FULL STACK</text></g>
+<text x="40" y="126" font-family="Georgia,serif" font-size="66" fill="#f4f2eb">Aditya Mondal</text>
+<text x="43" y="176" font-family="Arial,sans-serif" font-size="22" fill="#d9ed9b">Building software from the inside out.</text>
+<path d="M43 206H606" stroke="#789586" stroke-opacity=".65"/><circle cx="605" cy="53" r="5" fill="#d9ed9b"/>
+<g fill="none" stroke="#d9ed9b" stroke-width="1.5"><path d="M817 65V88H734V110M817 88H900V110"/><rect x="786" y="38" width="62" height="27" rx="3"/><rect x="702" y="110" width="64" height="26" rx="3"/><rect x="868" y="110" width="64" height="26" rx="3"/><path d="M723 110V136M745 110V136M889 110V136M911 110V136M807 38V65M827 38V65"/><path d="M766 123H868" stroke-dasharray="4 5"/></g>
+<g fill="none" stroke="#9cbca8" stroke-width="1.6"><path d="M694 210L752 173 816 218 878 176 946 212M694 210L816 218 946 212M752 173L878 176M752 173L816 218L878 176" stroke-dasharray="4 4"/><path d="M694 210L752 173L816 218L878 176L946 212" stroke="#d9ed9b" stroke-width="2.4"/><g fill="#203d34" stroke="#d9ed9b"><circle cx="694" cy="210" r="8"/><circle cx="752" cy="173" r="8"/><circle cx="816" cy="218" r="8"/><circle cx="878" cy="176" r="8"/><circle cx="946" cy="212" r="8"/></g></g>
+<g font-family="monospace" font-size="11" letter-spacing="1" fill="#b9d0bb"><text x="677" y="154">STORAGE / INDEX</text><text x="677" y="255">NETWORK / TOPOLOGY</text></g>
+</svg>
